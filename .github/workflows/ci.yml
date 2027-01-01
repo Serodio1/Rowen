@@ -53,7 +53,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           # The same uv as the Docker image (backend/Dockerfile).
           version: "0.12.22"
@@ -100,7 +100,7 @@ jobs:
       # Also turns ESLint errors into annotations on the PR. TypeScript errors
       # are only in the log: tsc prints paths relative to frontend/, which
       # GitHub cannot place in the files.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: frontend/.nvmrc
           cache: npm
@@ -153,7 +153,7 @@ jobs:
 
       # A whole match in a real browser (frontend/e2e), against the game just
       # started. Before the Smoke test, which ends by using up nginx's limits.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: frontend/.nvmrc
           cache: npm
@@ -360,7 +360,7 @@ jobs:
       # so it comes before signing in: a failed migration pushes nothing.
       # The revision still running meets the new tables for a moment, so a
       # migration must not break it (add, then remove in a later deployment).
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           # The same uv as the Docker image (backend/Dockerfile).
           version: "0.12.22"
